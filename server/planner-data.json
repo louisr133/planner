@@ -1,0 +1,839 @@
+{
+  "2026": {
+    "yearlyGoals": [
+      {
+        "text": "Finish the year with a plan I actually used.",
+        "done": false
+      },
+      {
+        "text": "Keep money, appointments, and deadlines visible.",
+        "done": false
+      },
+      {
+        "text": "Protect health and energy with monthly check-ins.",
+        "done": false
+      },
+      {
+        "text": "Keep career or work progress moving every month.",
+        "done": false
+      }
+    ],
+    "quarters": [
+      {
+        "objective": "Build a stable operating system for the year.",
+        "keyResults": [
+          {
+            "text": "Set annual priorities and baseline routines",
+            "done": false
+          },
+          {
+            "text": "Keep budget and important dates visible",
+            "done": false
+          },
+          {
+            "text": "Book overdue appointments or admin tasks",
+            "done": false
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "objective": "Turn momentum into repeatable progress.",
+        "keyResults": [
+          {
+            "text": "Improve one useful professional skill",
+            "done": false
+          },
+          {
+            "text": "Keep monthly reviews on schedule",
+            "done": false
+          },
+          {
+            "text": "Reduce one recurring source of friction",
+            "done": false
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "objective": "Protect energy and sharpen execution.",
+        "keyResults": [
+          {
+            "text": "Finish one significant project",
+            "done": false
+          },
+          {
+            "text": "Keep movement and rest consistent",
+            "done": false
+          },
+          {
+            "text": "Stay current on files, bills, and deadlines",
+            "done": false
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "objective": "Close the year cleanly and prepare the next cycle.",
+        "keyResults": [
+          {
+            "text": "Review the year honestly",
+            "done": false
+          },
+          {
+            "text": "Wrap up open loops",
+            "done": false
+          },
+          {
+            "text": "Set the first action for next year",
+            "done": false
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "importantDates": "",
+    "months": {
+      "2026-05": {
+        "goals": [],
+        "notes": "",
+        "days": {
+          "3": {
+            "todos": [
+              {
+                "text": "Create laptop folders: Court - May 29 and Job Search",
+                "category": "Life",
+                "done": false
+              },
+              {
+                "text": "Search email/texts/photos for attorney name, case number, court paperwork",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "List current money, expected income, and possible Columbus trip cost",
+                "category": "money",
+                "done": false
+              },
+              {
+                "text": "Work 2-3 Outlier hours if projects are available",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Write Monday's call list",
+                "category": "planning",
+                "done": false
+              },
+              {
+                "text": "Call mom",
+                "category": "Life",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "2",
+            "title": "Sunday, May 3 - Setup Day",
+            "focus": "Get organized before the weekday calls begin."
+          },
+          "4": {
+            "todos": [
+              {
+                "text": "Call Franklin County Municipal Court Clerk",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Ask for case number, attorney/public defender contact, appearance requirement, and submission process",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Call attorney/public defender if found",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Call mental health evaluation provider and ask for earliest appointment",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Work 3-4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 2 remote jobs",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Write down who you called, what they said, and next step",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Monday, May 4 - Legal Call Day",
+            "focus": "Start the court/evaluation chain. This is the highest-priority day."
+          },
+          "5": {
+            "todos": [
+              {
+                "text": "Follow up with any evaluation provider that did not answer",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Schedule earliest possible evaluation or intake",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Ask what written proof they can provide for court",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Work 4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 2 remote jobs",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Update resume headline for AI trainer / technical evaluator roles",
+                "category": "jobs",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Tuesday, May 5 - Evaluation Scheduling + Income",
+            "focus": "Lock in the mental health evaluation and keep money moving."
+          },
+          "6": {
+            "todos": [
+              {
+                "text": "Create job tracker with company, role, pay, remote, date, status, notes",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Search for AI Data Trainer, AI Evaluator, Search Quality Rater, Technical Support, Math Tutor roles",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Work 3-4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 3 jobs",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Clean and organize your workspace",
+                "category": "life",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Wednesday, May 6 - Resume and Job System Day",
+            "focus": "Build a repeatable system instead of randomly applying."
+          },
+          "7": {
+            "todos": [
+              {
+                "text": "Do a 30-minute legal/evaluation check-in only if needed",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Work 5 Outlier hours if projects are available",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 1-2 jobs after paid work",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Take a walk or do a short workout",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Plan Friday's lighter birthday workflow",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Thursday, May 7 - Paid Work Focus",
+            "focus": "Make money and reduce panic. Do not overthink the whole future today."
+          },
+          "8": {
+            "todos": [
+              {
+                "text": "Check for attorney/provider replies",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Send any missing information",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Work 2-3 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 1 job",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Do something for your birthday that does not wreck your money or mental health",
+                "category": "health",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Friday, May 8 - Birthday, But Protected",
+            "focus": "A lighter day that still protects your legal and financial situation."
+          },
+          "9": {
+            "todos": [
+              {
+                "text": "Confirm whether you contacted court and found attorney info",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Confirm whether evaluation is scheduled",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Calculate Outlier hours and money earned this week",
+                "category": "money",
+                "done": false
+              },
+              {
+                "text": "Count job applications submitted",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Write the biggest unresolved risk",
+                "category": "planning",
+                "done": false
+              },
+              {
+                "text": "Work 3 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 2 jobs",
+                "category": "jobs",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Saturday, May 9 - Weekly Review",
+            "focus": "Review the week like a strategist, not like a judge."
+          },
+          "10": {
+            "todos": [
+              {
+                "text": "Do laundry or basic room reset",
+                "category": "life",
+                "done": false
+              },
+              {
+                "text": "Check budget and expected income",
+                "category": "money",
+                "done": false
+              },
+              {
+                "text": "Review job tracker",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Work 2-3 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Write Monday's three biggest tasks",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Sunday, May 10 - Reset and Preparation",
+            "focus": "Prepare the second week so Monday does not ambush you."
+          },
+          "11": {
+            "todos": [
+              {
+                "text": "Call attorney again if no response",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Call court again if attorney is unreachable",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Call provider if evaluation is not confirmed",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Ask exactly what needs to be submitted before May 29",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Work 4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 2 jobs",
+                "category": "jobs",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Monday, May 11 - Follow-Up Day",
+            "focus": "Close open loops. Do not let unanswered calls become invisible problems."
+          },
+          "12": {
+            "todos": [
+              {
+                "text": "Apply to 5 remote or hybrid-accessible jobs",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Work 3 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Create a reusable cover letter template",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Take a 20-minute walk",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Update tracker with statuses",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Tuesday, May 12 - Job Application Push",
+            "focus": "Increase your number of opportunities without abandoning paid work."
+          },
+          "13": {
+            "todos": [
+              {
+                "text": "If evaluation happened, request written proof",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Save proof as PDF in Court - May 29 folder",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Email proof or appointment confirmation to attorney",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Ask whether you still need to appear on May 29",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Work 4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 1-2 jobs",
+                "category": "jobs",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Wednesday, May 13 - Evaluation/Legal Documentation Day",
+            "focus": "Get proof into the right hands or confirm what proof will be accepted."
+          },
+          "14": {
+            "todos": [
+              {
+                "text": "Work 5 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Take a 20-minute walk",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Do a 10-minute room reset",
+                "category": "life",
+                "done": false
+              },
+              {
+                "text": "Check email twice, not constantly",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Write tomorrow's court/travel decision questions",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Thursday, May 14 - Deep Work Day",
+            "focus": "Make this a money day. Boring, useful, repeatable."
+          },
+          "15": {
+            "todos": [
+              {
+                "text": "Ask attorney/court if you must appear in person on May 29",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "If travel is needed, price bus/train/flight/ride options",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "If travel is not needed, get written confirmation",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Work 3-4 Outlier hours",
+                "category": "work",
+                "done": false
+              },
+              {
+                "text": "Apply to 2 jobs",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Write Week 3 plan",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Friday, May 15 - Columbus Decision Day",
+            "focus": "Know whether you need to travel or whether the attorney can handle it."
+          },
+          "16": {
+            "todos": [
+              {
+                "text": "Answer: Do I know what is happening with May 29?",
+                "category": "legal",
+                "done": false
+              },
+              {
+                "text": "Answer: Is evaluation scheduled, completed, or submitted?",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Answer: How much did I earn from Outlier?",
+                "category": "money",
+                "done": false
+              },
+              {
+                "text": "Answer: How many applications did I submit?",
+                "category": "jobs",
+                "done": false
+              },
+              {
+                "text": "Answer: Am I more stable than two weeks ago?",
+                "category": "health",
+                "done": false
+              },
+              {
+                "text": "Write what schedule actually worked",
+                "category": "planning",
+                "done": false
+              }
+            ],
+            "notes": "",
+            "hoursWorked": "",
+            "title": "Saturday, May 16 - Two-Week Review",
+            "focus": "Measure progress, not feelings. Decide what needs to happen next."
+          }
+        },
+        "title": "May 2026",
+        "focus": "Court, evaluation, income, and job search follow-through."
+      },
+      "2026-01": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "January 2026",
+        "focus": "January planning and execution."
+      },
+      "2026-02": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "February 2026",
+        "focus": "February planning and execution."
+      },
+      "2026-03": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "March 2026",
+        "focus": "March planning and execution."
+      },
+      "2026-04": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "April 2026",
+        "focus": "April planning and execution."
+      },
+      "2026-06": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "June 2026",
+        "focus": "June planning and execution."
+      },
+      "2026-07": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "July 2026",
+        "focus": "July planning and execution."
+      },
+      "2026-08": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "August 2026",
+        "focus": "August planning and execution."
+      },
+      "2026-09": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "September 2026",
+        "focus": "September planning and execution."
+      },
+      "2026-10": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "October 2026",
+        "focus": "October planning and execution."
+      },
+      "2026-11": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "November 2026",
+        "focus": "November planning and execution."
+      },
+      "2026-12": {
+        "goals": [
+          {
+            "text": "Set this month's top outcome",
+            "done": false
+          },
+          {
+            "text": "Finish one meaningful project step",
+            "done": false
+          },
+          {
+            "text": "Review progress before the month ends",
+            "done": false
+          }
+        ],
+        "notes": "",
+        "days": {},
+        "title": "December 2026",
+        "focus": "December planning and execution."
+      }
+    }
+  }
+}
